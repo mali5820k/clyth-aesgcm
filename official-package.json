@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-aesgcm",
+  "repositoryName": "clyth-aesgcm",
+  "scope": "Native AES-128-GCM; the candidate remains under security review.",
+  "status": "experimental"
+}

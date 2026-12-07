@@ -1,0 +1,26 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [],
+  "license": "MIT",
+  "name": "aesgcm",
+  "repository": "https://github.com/mali5820k/clyth-aesgcm",
+  "resources": [
+    "notices/BearSSL-LICENSE.txt",
+    "notices/cifra-COPYING",
+    "README.md",
+    "examples/nist.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py",
+    "third-party-notices/bearssl-ct-aes-sbox/1-BearSSL-LICENSE.txt",
+    "third-party-notices/bearssl-ct-aes-sbox/source-header-1.txt",
+    "third-party-notices/cifra-gf128/1-cifra-COPYING",
+    "third-party-notices/cifra-gf128/source-header-1.txt"
+  ],
+  "version": "0.1.0"
+}
