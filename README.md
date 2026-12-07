@@ -56,3 +56,14 @@ From a clean checkout, run `python3 build-release.py --out .build/release` with 
 | [ExternalLicenses.md](ExternalLicenses.md) | Generated human-readable representation of the external licensing records. |
 
 Applicable upstream license terms and copyright notices remain in effect for their respective components. Retain original notices and the generated `.licenses.json` when redistributing compiled modules or applications. Run `python3 scripts/render-licenses.py --check` to verify the local inventory.
+
+
+### Upstream Acknowledgment & Maintenance Responsibility
+
+Clyth gratefully acknowledges the original developers, maintainers, and contributors whose open-source implementations have contributed to the development of its compiler, standard library, and package ecosystem.
+
+Where an upstream implementation has been ported, translated, or adapted into Clyth, the resulting implementation is independently developed and maintained by the Clyth project. These adaptations are not official upstream releases and do not imply endorsement, affiliation, or maintenance responsibility on the part of the original developers.
+
+Bug reports, feature requests, performance concerns, and support requests specific to Clyth implementations should be directed to the respective Clyth repository rather than to the original upstream maintainers.
+
+All applicable upstream copyrights, licensing terms, and implementation provenance are preserved and acknowledged.
